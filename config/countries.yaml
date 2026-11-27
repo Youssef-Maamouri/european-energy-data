@@ -1,0 +1,20 @@
+countries:
+  DE:
+    name: Germany
+    currency: EUR
+    bidding_zone: "10Y1001A1001A82H"
+
+  FR:
+    name: France
+    currency: EUR
+    bidding_zone: "10YFR-RTE------C"
+
+  ES:
+    name: Spain
+    currency: EUR
+    bidding_zone: "10YES-REE------0"
+
+  NL:
+    name: Netherlands
+    currency: EUR
+    bidding_zone: "10YNL----------L"

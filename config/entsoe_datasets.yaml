@@ -1,0 +1,28 @@
+study:
+  start_date: "2025-01-01T00:00:00Z"
+  end_date: "2026-01-01T00:00:00Z"
+  timezone: "UTC"
+
+datasets:
+  actual_load:
+    document_type: "A65"
+    process_type: "A16"
+    business_type: "A04"
+    area_parameter: "outBiddingZone_Domain"
+
+  actual_generation:
+    document_type: "A75"
+    process_type: "A16"
+    area_parameter: "in_Domain"
+
+  day_ahead_prices:
+    document_type: "A44"
+    area_parameters:
+      - "in_Domain"
+      - "out_Domain"
+
+  physical_flows:
+    document_type: "A11"
+    area_parameters:
+      - "in_Domain"
+      - "out_Domain"

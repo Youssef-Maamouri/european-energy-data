@@ -1,0 +1,19 @@
+sources:
+  entsoe:
+    name: ENTSO-E Transparency Platform
+    base_url: "https://web-api.tp.entsoe.eu/api"
+    authentication: api_token
+
+  open_meteo:
+    name: Open-Meteo
+    base_url: "https://archive-api.open-meteo.com/v1/archive"
+    authentication: none
+
+  eurostat:
+    name: Eurostat
+    base_url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+    authentication: none
+
+  ember:
+    name: Ember
+    authentication: none

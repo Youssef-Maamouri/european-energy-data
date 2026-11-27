@@ -1,0 +1,38 @@
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "european-energy-intelligence"
+version = "0.1.0"
+description = "A data engineering project exploring European electricity markets through energy, weather, and market data."
+requires-python = ">=3.11"
+dependencies = [
+    "requests",
+    "python-dotenv",
+    "PyYAML",
+    "pandas",
+    "lxml",
+    "boto3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+    "mypy",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "integration: tests requiring external services or real APIs",
+]
